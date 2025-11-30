@@ -1,0 +1,15 @@
+[submodule "resources/effect"]
+	path = resources/effect
+	url = git@github.com:Effect-TS/effect.git
+[submodule "resources/river"]
+	path = resources/river
+	url = git@github.com:bmdavis419/river.git
+[submodule "resources/neverthrow"]
+	path = resources/neverthrow
+	url = git@github.com:supermacro/neverthrow.git
+[submodule "resources/opentui"]
+	path = resources/opentui
+	url = git@github.com:sst/opentui.git
+[submodule "resources/opencode"]
+	path = resources/opencode
+	url = git@github.com:sst/opencode.git
